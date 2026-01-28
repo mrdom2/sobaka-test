@@ -1,0 +1,606 @@
+<!DOCTYPE html><html lang="ru"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>test task</title>
+    <link rel="shortcut icon" href="images/fav.png">
+    <!--css-->
+    <link rel="stylesheet" href="css/style.min.css">
+
+    <script src="js/jquery.min.js" defer=""></script>
+    <script src="js/bootstrap.bundle.min.js" defer=""></script>
+    <script src="js/main.js" defer=""></script>
+</head>
+<body>
+<header class="header" id="header">
+    <div class="header__wrapper">
+        <nav class="navbar">
+            <div class="container">
+                <div class="row">
+                    <div class="navbar__brand col-lg-1 col-sm-6">
+                        <a href="#" class="navbar__logo">
+                            <img src="images/brand.svg" alt="brand-logo" width="56" height="56">
+                        </a>
+                    </div>
+                    <div class="navbar__burger col-sm-6 d-lg-none">
+                        <div class="navbar__burger__wrapper">
+                            <button type="button" class="navbar__burger__button ml-auto">
+                                <span class="line"></span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="navbar__content d-flex col-lg-11">
+                        <div class="navbar__content__menu">
+                            <ul class="menu list-unstyled d-flex">
+                                <li class="menu__item">
+                                    <a href="#" class="menu__item__link" target="_blank">
+                                        О чем курс
+                                    </a>
+                                </li>
+                                <li class="menu__item">
+                                    <a href="#tariffs" class="menu__item__link scroll" target="_blank">
+                                        Записаться на курс
+                                    </a>
+                                </li>
+                                <li class="menu__item">
+                                    <a href="#" class="menu__item__link" target="_blank">
+                                        Контакты
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="navbar__content__socials d-flex">
+                            <a class="navbar__content__socials__social d-flex telegram">
+                                <img src="images/telegram_logo.svg" alt="Телеграм" width="32" height="32">
+                            </a>
+                            <a class="navbar__content__socials__social d-flex whatsup">
+                                <img src="images/whatsup_logo.svg" alt="Whatsup" width="32" height="32">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </div>
+</header>
+<main class="main">
+    <section class="primary" id="primary">
+    <div class="primary__wrapper">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-lg-8 primary__row">
+                    <div class="primary__header">
+                        <h1 class="title">
+                            Петербург
+                            <span>
+                                сквозь года
+                            </span>
+                        </h1>
+
+                        <h3 class="subtitle">
+                            с Владимиром Заруцким
+                        </h3>
+                    </div>
+                    <div class="primary__list">
+                        <ul class="list list-unstyled">
+                            <li class="list__item list__item--dot">
+                                Нарисуйте <strong class="color--secondary">
+                                12 пейзажей:</strong> от ретро Петербурга до сегодняшних дней
+                            </li>
+                            <li class="list__item list__item--dot">
+                                Изучите <strong class="color--secondary">
+                                способы передачи особенностей архитектуры</strong> с помощью акварели
+                            </li>
+                            <li class="list__item list__item--dot">
+                                Научитесь передавать <strong class="color--secondary">
+                                художественные образы и замыслы</strong>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="primary__button">
+                        <a href="#course" class="button button--gradient scroll">
+                            <span>узнать подробности</span>
+                        </a>
+                    </div>
+                    <div class="primary__col">
+                        <picture>
+                            <source type="image/webp" srcset="images/primary-col-mob.webp" media="(max-width: 992px)">
+                            <img src="images/primary-col.webp" alt="Коллаж">
+                        </picture>
+                    </div>
+                </div>
+            </div>
+            <div class="primary__cards">
+                <div class="row">
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="card block--border">
+                            <p>
+                                <strong class="color--secondary">Материал:</strong> <br> акварель
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="card block--border">
+                            <p>
+                                <strong class="color--secondary">Количество <br>картин:</strong> 12
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="card block--border">
+                            <p>
+                                <strong class="color--secondary">Продолжительность <br>курса:</strong> 20 часов
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="card block--border">
+                            <p>
+                                <strong class="color--secondary">Доступ:</strong><br> бессрочный
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+    <section class="course" id="course">
+    <div class="course__wrapper">
+        <div class="container">
+            <div class="course__row row">
+                <div class="col-lg-8 col-12 block--border">
+                    <div class="course__card">
+                        <h2 class="title">
+                            Для кого будет полезен курс
+                        </h2>
+                        <p>
+                            На моем курсе «Петербург сквозь года с Владимиром Заруцким» вы научитесь рисовать акварелью городские пейзажи. Этот курс для тех, кто хочет <strong class="color--secondary">научиться или усовершенствовать свои навыки в акварели.</strong> Уверен, вам понравится!
+                        </p>
+                    </div>
+                </div>
+                <picture>
+                    <img src="images/course-bg-img.webp" alt="Картинка курса" class="course__image block--border" loading="lazy">
+                </picture>
+            </div>
+        </div>
+    </div>
+</section>
+    <section class="materials" id="materials">
+  <div class="materials__wrapper">
+    <div class="materials__header">
+      <h2 class="title">
+        Материалы на курс
+      </h2>
+    </div>
+    <div class="container">
+      <div class="materials__grid row">
+        <div class="col-12 col-lg-3">
+          <div class="materials__card">
+            <div class="materials__card__picture">
+              <picture>
+                <img src="images/materials-1.webp" alt="Краски" class="materials__card__picture__image" width="95" height="95" loading="lazy">
+              </picture>
+            </div>
+            <div class="materials__card__title">
+              <h6 class="color--secondary">
+                Краски
+              </h6>
+            </div>
+            <div class="materials__card__description">
+              <div class="window">
+                <button type="button" class="button button--window">
+                  Список красок
+                </button>
+
+                <div class="window__drop">
+                  <ul class="list list-unstyled">
+                    <li class="list__item list__item--dot">
+                      Кобальт лазурно-голубой
+                    </li>
+                    <li class="list__item list__item--dot">
+                      Горизонт синий
+                    </li>
+                    <li class="list__item list__item--dot">
+                      Кобальт бирюзовый
+                    </li>
+                    <li class="list__item list__item--dot">
+                      Церулеум
+                    </li>
+                    <li class="list__item list__item--dot">
+                      Сиена натуральная
+                    </li>
+                    <li class="list__item list__item--dot">
+                      Охра красная
+                    </li>
+                  </ul>
+                  <ul class="list list-unstyled">
+                    <li class="list__item list__item--dot">
+                      Сиена жженая
+                    </li>
+                    <li class="list__item list__item--dot">
+                      Пиррол оранжевый
+                    </li>
+                    <li class="list__item list__item--dot">
+                      Кадмий красный светлый
+                    </li>
+                    <li class="list__item list__item--dot">
+                      Опера
+                    </li>
+                    <li class="list__item list__item--dot">
+                      Кобальт
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-lg-3">
+          <div class="materials__card">
+            <div class="materials__card__picture">
+              <picture>
+                <img src="images/materials-2.webp" alt="Краски" class="materials__card__picture__image" width="95" height="95" loading="lazy">
+              </picture>
+            </div>
+            <div class="materials__card__title">
+              <h6 class="color--secondary">
+                Кисти
+              </h6>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-lg-3">
+          <div class="materials__card">
+            <div class="materials__card__picture">
+              <picture>
+                <img src="images/materials-3.webp" alt="Краски" class="materials__card__picture__image" width="95" height="95" loading="lazy">
+              </picture>
+            </div>
+            <div class="materials__card__title">
+              <h6 class="color--secondary">
+                Бумага
+              </h6>
+            </div>
+            <div class="materials__card__description">
+              <p>
+                300гр/м, хлопок Saunders Waterford, Палаццо
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-lg-3">
+          <div class="materials__card">
+            <div class="materials__card__picture">
+              <picture>
+                <img src="images/materials-4.webp" alt="Краски" class="materials__card__picture__image" width="95" height="95" loading="lazy">
+              </picture>
+            </div>
+            <div class="materials__card__title">
+              <h6 class="color--secondary">
+                Карандаш 2В, 3В
+              </h6>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container">
+      <div class="materials__text">
+        <p>
+          Всё это рекомендации, не обязательно использовать то же самое!
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+    <section class="tariffs" id="tariffs">
+    <div class="tariffs__wrapper">
+        <div class="tariffs__header">
+            <h2 class="title">
+                Тарифы
+            </h2>
+        </div>
+        <div class="tariffs__grid">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 col-md-10 offset-md-1 col-lg-4 offset-lg-0">
+                        <div class="tariffs__tariff">
+                            <div class="tariffs__tariff__header d-flex">
+                                <h6>
+                                    Рисую сам
+                                </h6>
+                            </div>
+                            <div class="tariffs__tariff__content">
+                                <div class="tariffs__tariff__content__picture">
+                                    <img src="images/collage.webp" alt="Коллаж" loading="lazy">
+                                </div>
+
+                                <div class="tariffs__tariff__content__list">
+                                    <ul class="list list-unstyled">
+                                        <li class="list__item list__item--dot">
+                                            12 пейзажей: от ретро Петербурга до сегодняшних дней
+                                        </li>
+                                        <li class="list__item list__item--dot">
+                                            17 уроков : теория + практика + развивающие упражнения
+                                        </li>
+                                        <li class="list__item list__item--dot list__item--cross">
+                                            Личная часовая онлайн-консультация с экспертом курса
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <div class="tariffs__tariff__content__price">
+                                    <div class="price d-flex flex-column" data-origin="7990" data-sale="4990">
+                                        <div class="price__origin">
+                                            <span class="total">
+                                                7 990 ₽
+                                            </span>
+                                        </div>
+                                        <div class="price__sale">
+                                            <span>
+                                                4 990 ₽
+                                            </span>
+                                        </div>
+                                    </div>
+
+                                    <div class="currency d-flex justify-content-center">
+                                        <div class="currency__item">
+                                            <button type="button" class="currency__item__button active" data-currency="rub">
+                                                ₽
+                                            </button>
+                                        </div>
+                                        <div class="currency__item">
+                                            <button type="button" class="currency__item__button" data-currency="usd">
+                                                $
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="tariffs__tariff__content__button">
+                                    <a href="#" class="button button--gradient">
+                                        <span>узнать подробности</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-10 offset-md-1 col-lg-4 offset-lg-0">
+                        <div class="tariffs__tariff">
+                            <div class="tariffs__tariff__header d-flex">
+                                <h6>
+                                    С поддержкой
+                                </h6>
+                            </div>
+                            <div class="tariffs__tariff__content">
+                                <div class="tariffs__tariff__content__picture">
+                                    <img src="images/collage.webp" alt="Коллаж" loading="lazy">
+                                </div>
+
+                                <div class="tariffs__tariff__content__list">
+                                    <ul class="list list-unstyled">
+                                        <li class="list__item list__item--dot">
+                                            12 пейзажей: от ретро Петербурга до сегодняшних дней
+                                        </li>
+                                        <li class="list__item list__item--dot">
+                                            17 уроков : теория + практика + развивающие упражнения
+                                        </li>
+                                        <li class="list__item list__item--dot list__item--cross">
+                                            Личная часовая онлайн-консультация с экспертом курса
+                                        </li>
+                                        <li class="list__item list__item--dot">
+                                            <svg fill="currentColor" height="64px" width="64px" version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" xmlns:xlink="http://www.w3.org/1999/xlink" enable-background="new 0 0 512 512" stroke="#000000" class="emodzi">
+
+                                                <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+
+                                                <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+
+                                                <g id="SVGRepo_iconCarrier"> <g> <g> <g> <path d="M256,501C120.9,501,11,391.1,11,256S120.9,11,256,11s245,109.9,245,245S391.1,501,256,501z M256,51.8 C143.4,51.8,51.8,143.4,51.8,256c0,112.6,91.6,204.2,204.2,204.2c112.6,0,204.2-91.6,204.2-204.2 C460.2,143.4,368.6,51.8,256,51.8z"></path> </g> <g> <g> <path d="m247.7,412.3v-31.1c-15.5-2-28.2-5.4-37.9-10.4-9.7-5-18.1-13.1-25.2-24.2-7.1-11.2-11.2-24.8-12.3-40.9l31.2-5.9c2.4,16.7 6.7,28.9 12.8,36.7 8.7,11 19.2,17.2 31.4,18.5v-98.9c-12.8-2.4-25.8-7.4-39.2-14.8-9.9-5.5-17.5-13.2-22.9-22.9-5.3-9.8-8-20.9-8-33.3 0-22.1 7.8-40 23.5-53.7 10.5-9.2 26-14.8 46.6-16.9v-14.8h18.3v14.8c18.1,1.7 32.4,7 43,15.9 13.6,11.3 21.7,26.7 24.5,46.4l-32.1,4.8c-1.8-12.2-5.7-21.5-11.5-28-5.8-6.5-13.8-10.8-23.9-12.9v89.5c15.6,3.9 26,7 31.1,9.1 9.7,4.3 17.5,9.4 23.6,15.5 6.1,6.1 10.8,13.3 14.1,21.7 3.3,8.4 4.9,17.5 4.9,27.3 0,21.5-6.8,39.5-20.5,53.8-13.7,14.4-31.4,22.1-53.1,23.1v31.4h-18.4zm0-271.7c-12.1,1.8-21.6,6.7-28.6,14.5-7,7.8-10.4,17.1-10.4,27.8 0,10.6 3,19.4 8.9,26.6 5.9,7.1 16,12.8 30.1,17.1v-86zm18.3,214.6c12.1-1.5 22.1-6.7 29.9-15.7 7.9-9 11.8-20.1 11.8-33.3 0-11.3-2.8-20.3-8.4-27.2-5.6-6.8-16.7-13-33.4-18.4v94.6z"></path> </g> </g> </g> </g> </g>
+                                            </svg> +1000 бонусных рублей! Можно потратить при покупке курса на следующем марафоне. Сгорают через 3 месяца
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <div class="tariffs__tariff__content__price">
+                                    <div class="price d-flex flex-column" data-origin="9990" data-sale="5990">
+                                        <div class="price__origin">
+                                            <span class="total">
+                                                9 990 ₽
+                                            </span>
+                                        </div>
+                                        <div class="price__sale">
+                                            <span>
+                                                5 990 ₽
+                                            </span>
+                                        </div>
+                                    </div>
+
+                                    <div class="currency d-flex justify-content-center">
+                                        <div class="currency__item">
+                                            <button type="button" class="currency__item__button active" data-currency="rub">
+                                                ₽
+                                            </button>
+                                        </div>
+                                        <div class="currency__item">
+                                            <button type="button" class="currency__item__button" data-currency="usd">
+                                                $
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="tariffs__tariff__content__button">
+                                    <a href="#" class="button button--gradient">
+                                        <span>узнать подробности</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-10 offset-md-1 col-lg-4 offset-lg-0">
+                        <div class="tariffs__tariff">
+                            <div class="tariffs__tariff__header d-flex">
+                                <h6>
+                                    VIP
+                                </h6>
+                            </div>
+                            <div class="tariffs__tariff__content">
+                                <div class="tariffs__tariff__content__picture">
+                                    <img src="images/collage-my.webp" alt="Коллаж" loading="lazy">
+                                </div>
+
+                                <div class="tariffs__tariff__content__list">
+                                    <ul class="list list-unstyled">
+                                        <li class="list__item list__item--dot">
+                                            12 пейзажей: от ретро Петербурга до сегодняшних дней
+                                        </li>
+                                        <li class="list__item list__item--dot">
+                                            17 уроков : теория + практика + развивающие упражнения
+                                        </li>
+                                        <li class="list__item list__item--dot">
+                                            Личная часовая онлайн-консультация с экспертом курса
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <div class="tariffs__tariff__content__price">
+                                    <div class="price d-flex flex-column" data-origin="22980" data-sale="15990">
+                                        <div class="price__origin">
+                                            <span class="total">
+                                                22 980 ₽
+                                            </span>
+                                        </div>
+                                        <div class="price__sale">
+                                            <span>
+                                                15 990 ₽
+                                            </span>
+                                        </div>
+                                    </div>
+
+                                    <div class="currency d-flex justify-content-center">
+                                        <div class="currency__item">
+                                            <button type="button" class="currency__item__button active" data-currency="rub">
+                                                ₽
+                                            </button>
+                                        </div>
+                                        <div class="currency__item">
+                                            <button type="button" class="currency__item__button" data-currency="usd">
+                                                $
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="tariffs__tariff__content__button">
+                                    <a href="#" class="button button--gradient">
+                                        <span>узнать подробности</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+    <section class="faq" id="faq">
+    <div class="faq__wrapper">
+        <div class="faq__header">
+            <div class="container">
+                <h2 class="title">
+                    Частые вопросы
+                </h2>
+            </div>
+        </div>
+        <div class="faq__content">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 d-flex flex-column flex-gap">
+                        <div class="question block--border">
+                            <div class="question__header">
+                                <div class="question__header__text" data-toggle="collapse" data-target="#collapseFaq" aria-expanded="false" aria-controls="collapseFaq">
+                                    <p>
+                                        Я совсем не умею рисовать. Стоит ли мне идти на курс?
+                                    </p>
+                                </div>
+                                <div class="question__header__arrow" data-toggle="collapse" data-target="#collapseFaq" aria-expanded="false" aria-controls="collapseFaq">
+                                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M33.8774 12.6907L19.9913 25.9928L6.10525 12.6907C5.8462 12.451 5.43331 12.458 5.18306 12.7061C4.93898 12.9482 4.93898 13.332 5.18306 13.574L19.5309 27.3171C19.7855 27.561 20.1984 27.561 20.4531 27.3171L34.8009 13.574C35.06 13.3343 35.0671 12.9389 34.8169 12.6907C34.5667 12.4425 34.1539 12.4357 33.8947 12.6753C33.8893 12.6804 33.884 12.6855 33.8787 12.6907L33.8774 12.6907Z" fill="currentColor"></path>
+                                        <path d="M19.9927 27.5C19.8196 27.5003 19.6535 27.4347 19.5309 27.3176L5.18308 13.5752C4.93283 13.3271 4.94004 12.9316 5.1991 12.6919C5.45186 12.4581 5.85252 12.4581 6.10521 12.6919L19.9926 25.992L33.8787 12.6907C34.129 12.4426 34.5418 12.4357 34.8009 12.6753C35.06 12.915 35.0671 13.3104 34.8169 13.5586C34.8117 13.5638 34.8064 13.5689 34.8009 13.574L20.4531 27.3163C20.3311 27.4336 20.1655 27.4996 19.9927 27.5Z" fill="currentColor"></path>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="question__content collapse" id="collapseFaq">
+                                <p>
+                                    Конечно стоит! Курс специально построен так что сначала идут простые картины а потом более сложные, так что вы успеете влиться в процесс и достичь высоких результатов!
+                                </p>
+                                <p>
+                                    Для опытных художников курс также будет полезен. Вы сможете ещё больше отработать технику, а также увеличить свою насмотренность.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="question block--border">
+                            <div class="question__header">
+                                <div class="question__header__text" data-toggle="collapse" data-target="#collapseFaqB" aria-expanded="false" aria-controls="collapseFaqB">
+                                    <p>
+                                        Как устроена обратная связь?
+                                    </p>
+                                </div>
+                                <div class="question__header__arrow" data-toggle="collapse" data-target="#collapseFaqB" aria-expanded="false" aria-controls="collapseFaqB">
+                                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M33.8774 12.6907L19.9913 25.9928L6.10525 12.6907C5.8462 12.451 5.43331 12.458 5.18306 12.7061C4.93898 12.9482 4.93898 13.332 5.18306 13.574L19.5309 27.3171C19.7855 27.561 20.1984 27.561 20.4531 27.3171L34.8009 13.574C35.06 13.3343 35.0671 12.9389 34.8169 12.6907C34.5667 12.4425 34.1539 12.4357 33.8947 12.6753C33.8893 12.6804 33.884 12.6855 33.8787 12.6907L33.8774 12.6907Z" fill="currentColor"></path>
+                                        <path d="M19.9927 27.5C19.8196 27.5003 19.6535 27.4347 19.5309 27.3176L5.18308 13.5752C4.93283 13.3271 4.94004 12.9316 5.1991 12.6919C5.45186 12.4581 5.85252 12.4581 6.10521 12.6919L19.9926 25.992L33.8787 12.6907C34.129 12.4426 34.5418 12.4357 34.8009 12.6753C35.06 12.915 35.0671 13.3104 34.8169 13.5586C34.8117 13.5638 34.8064 13.5689 34.8009 13.574L20.4531 27.3163C20.3311 27.4336 20.1655 27.4996 19.9927 27.5Z" fill="currentColor"></path>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="question__content collapse" id="collapseFaqB">
+                                <p>
+                                    В конце урока вы выложите фотографию своей работы. У преподавателя будет возможность оставить к вашей работе текстовый, графический (пометки на рисунке), а также аудио-комментарий.
+                                </p>
+                                <p>
+                                    В нижней части каждого урока будет блок комментариев, где можно задавать любые вопросы по обучению.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+</main>
+<footer class="footer" id="footer">
+    <div class="footer__wrapper">
+        <div class="container">
+            <div class="col-12">
+                <div class="footer__row row">
+                    <div class="footer__politic footer--text">
+                        <a href="#">
+                            Политика приватности
+                        </a>
+                    </div>
+                    <div class="footer__help footer--text">
+                        <p>
+                            По всем вопросам вы можете писать в службу поддержки:
+                        </p>
+                    </div>
+                    <div class="footer__mail footer--text">
+                        <a href="#">
+                            admin@sobakarisovaka.ru
+                        </a>
+                    </div>
+                    <div class="footer__data footer--text">
+                        <p>
+                            © 2025, ИП Косенко Андрей Владимирович, ОГРН 308614728400011
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+<!--scripts-->
+
+</body></html>
